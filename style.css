@@ -1,0 +1,244 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
+
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f4f4f4;
+  color: #111;
+}
+
+/* ================= NAVBAR ================= */
+.navbar {
+  background-color: #1a3d2b !important;
+}
+
+.navbar-brand,
+.nav-link {
+  color: #000 !important;
+  font-weight: 600;
+}
+
+.nav-link:hover {
+  color: #7fc99b !important;
+}
+
+/* ================= HERO ================= */
+.hero-heading {
+  background-color: #0f2d1c;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero-heading h1 {
+  color: #fff;
+  font-size: 2.8rem;
+  font-weight: 700;
+}
+
+.hero-heading p {
+  color: #a8d5b5;
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+/* ================= GENERAL CONTAINER ================= */
+.container {
+  padding: 40px 20px;
+}
+
+/* ================= CAROUSEL ================= */
+.carousel {
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+}
+
+.carousel-inner {
+  height: 450px;
+}
+
+.carousel-item img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+}
+
+/* ================= CONTENT BOX ================= */
+.content-container {
+  background: #fff;
+  border-radius: 12px;
+  padding: 30px 25px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-top: 4px solid #1a3d2b;
+}
+
+.content-container h2 {
+  color: #0f2d1c;
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.content-container h3 {
+  color: #1a3d2b;
+  font-size: 1.1rem;
+  margin-top: 15px;
+}
+
+/* ================= ACCORDION ================= */
+.accordion {
+  margin: 40px 20px;
+}
+
+.accordion-item {
+  border-radius: 8px !important;
+  overflow: hidden;
+  margin-bottom: 10px;
+  border: 1px solid #c8e6c9;
+}
+
+.accordion-button {
+  background-color: #1a3d2b;
+  color: #fff;
+  font-weight: 600;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: #0f2d1c;
+  color: #fff;
+}
+
+.accordion-button:focus {
+  box-shadow: none;
+}
+
+/* ================= DISTRICT INTRO ================= */
+.districts-intro {
+  background-color: #0f2d1c;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.districts-intro h1 {
+  color: #fff;
+  font-size: 2.4rem;
+}
+
+.districts-intro p {
+  color: #a8d5b5;
+}
+
+/* ================= CARDS ================= */
+.card {
+  border: none;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 3px 16px rgba(0,0,0,0.12);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card-img-top {
+  height: 180px;
+  object-fit: cover;
+}
+
+.card-title {
+  font-weight: 700;
+  color: #0f2d1c;
+}
+
+.btn-primary {
+  background-color: #1a3d2b !important;
+  border: none !important;
+}
+
+/* ================= CONTACT CARDS ================= */
+.card h5.fw-bold {
+  color: #0f2d1c;
+}
+
+/* ================= DISTRICT DETAIL PAGE ================= */
+.district-hero {
+  background-color: #0f2d1c;
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.district-hero h1 {
+  color: #fff;
+  font-size: 2.4rem;
+}
+
+.district-hero p {
+  color: #a8d5b5;
+}
+
+/* TEXT */
+.district-detail p {
+  font-size: 0.95rem;
+  line-height: 1.8;
+  color: #333;
+}
+
+.district-detail p strong {
+  color: #0f2d1c;
+  font-size: 1.05rem;
+  display: block;
+  margin-top: 15px;
+}
+
+/* IMAGE */
+.district-img {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 16px rgba(0,0,0,0.15);
+  border: 2px solid #1a3d2b;
+}
+
+/* MAP */
+.map-container {
+  position: sticky;
+  top: 20px;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.15);
+  border: 2px solid #1a3d2b;
+}
+
+.map-container iframe {
+  width: 100%;
+  height: 500px;
+  border: 0;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .carousel-inner,
+  .carousel-item img {
+    height: 260px;
+  }
+
+  .hero-heading h1 {
+    font-size: 1.9rem;
+  }
+
+  .map-container {
+    position: static;
+  }
+
+  .map-container iframe {
+    height: 280px;
+  }
+}
